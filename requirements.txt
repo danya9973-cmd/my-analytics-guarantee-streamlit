@@ -1,0 +1,4 @@
+# Streamlit 대시보드(streamlit_app.py)만 쓰는 패키지. 파이프라인 실행용이 아님 — 앱은 스냅샷 JSON만 읽는다.
+streamlit>=1.45
+pandas>=2.0
+plotly>=5.20
