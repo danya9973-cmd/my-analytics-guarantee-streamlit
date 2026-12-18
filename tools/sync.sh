@@ -8,4 +8,6 @@ cp "$SRC"/site/data/snapshot_weekly.json "$SRC"/site/data/snapshot_monthly.json 
 cp "$SRC"/streamlit_app.py "$SRC"/requirements.txt "$HERE"/
 cp "$SRC"/dash/*.py "$HERE"/dash/
 cp "$SRC"/.streamlit/config.toml "$HERE"/.streamlit/
+mkdir -p "$HERE"/site/assets/logo
+cp "$SRC"/site/assets/logo/gcgf-signature.png "$HERE"/site/assets/logo/   # 재단 CI 시그니처(사이드바 로고)
 echo "복사 끝 — git -C \"$HERE\" status 로 바뀐 파일을 보고 커밋 · push 하세요"

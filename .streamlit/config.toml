@@ -1,8 +1,9 @@
 [theme]
 base = "light"
-primaryColor = "#3B4FD8"
-backgroundColor = "#FFFFFF"
-secondaryBackgroundColor = "#F4F6FB"
+# 재단 CI 남색 계열 — HTML 대시보드(rules/brand.yaml colors)와 같은 값 (2026-12-18)
+primaryColor = "#043F8B"             # CI 남색 — 단추 · 탭 밑줄 · 선택 · 차트 기본색
+backgroundColor = "#F3F5F8"          # 페이지 바탕 (카드는 흰색)
+secondaryBackgroundColor = "#E7EEF7" # 사이드바 · 입력 상자 (남색을 아주 옅게)
 textColor = "#0F1A3D"
 
 [client]

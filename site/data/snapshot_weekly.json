@@ -2,7 +2,7 @@
  "schema_version": "1.0",
  "cycle": "weekly",
  "title": "보증 심사 처리 주간 보고",
- "generated_at": "2026-12-14T14:17:27+09:00",
+ "generated_at": "2026-12-18T09:49:32+09:00",
  "data_cutoff": "2026-12-14",
  "modules": {
   "change": true,
@@ -824,7 +824,7 @@
      }
     ],
     "computed": [],
-    "snapshot_at": "2026-12-14T14:17:27+09:00",
+    "snapshot_at": "2026-12-18T09:49:32+09:00",
     "engine": "vendor/studio_engine/semantic.py"
    }
   },
@@ -2405,7 +2405,7 @@
      }
     ],
     "computed": [],
-    "snapshot_at": "2026-12-14T14:17:27+09:00",
+    "snapshot_at": "2026-12-18T09:49:32+09:00",
     "engine": "vendor/studio_engine/semantic.py",
     "inputs": {
      "a": "workspace/semantic/metrics/biz_days_total.yaml",
@@ -3949,7 +3949,7 @@
      }
     ],
     "computed": [],
-    "snapshot_at": "2026-12-14T14:17:27+09:00",
+    "snapshot_at": "2026-12-18T09:49:32+09:00",
     "engine": "vendor/studio_engine/semantic.py"
    }
   },
@@ -5305,7 +5305,7 @@
      }
     ],
     "computed": [],
-    "snapshot_at": "2026-12-14T14:17:27+09:00",
+    "snapshot_at": "2026-12-18T09:49:32+09:00",
     "engine": "vendor/studio_engine/semantic.py"
    }
   },
@@ -6651,7 +6651,7 @@
      }
     ],
     "computed": [],
-    "snapshot_at": "2026-12-14T14:17:27+09:00",
+    "snapshot_at": "2026-12-18T09:49:32+09:00",
     "engine": "vendor/studio_engine/semantic.py"
    }
   }
@@ -11783,7 +11783,7 @@
   },
   "lock": {
    "file": "rules/calendar.lock.json",
-   "checked_on": "2026-12-14",
+   "checked_on": "2026-12-18",
    "events": {
     "year-end-leave": {
      "sha256": "31d2d0f4b98bc370bad0a2740de1874da5bd6913a5f1ac10be33c09b245f63f7",
@@ -11833,7 +11833,7 @@
    },
    "confirmations": {}
   },
-  "run_on": "2026-12-14",
+  "run_on": "2026-12-18",
   "events": [
    {
     "id": "year-end-leave",
@@ -13445,5 +13445,5 @@
    ]
   }
  },
- "run_seconds": 1.88
+ "run_seconds": 2.95
 }

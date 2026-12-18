@@ -3,6 +3,7 @@
 site/data/snapshot_<cycle>.json 만 읽는다. 숫자를 다시 세지 않는다 — 판정 · 기여도 · 실험 숫자는 모두 스냅샷에서 옮긴다.
 """
 import html
+from pathlib import Path
 
 import pandas as pd
 import plotly.graph_objects as go
@@ -13,6 +14,11 @@ from dash.style import badge, card, inject_css
 
 st.set_page_config(page_title="보증 심사 처리 대시보드", page_icon=":material/monitoring:", layout="wide")
 inject_css()
+
+# 재단 CI 시그니처(가로형) — HTML 대시보드와 같은 파일(site/assets/logo/). 파일이 없으면 넘어간다
+LOGO = Path(__file__).parent / "site/assets/logo/gcgf-signature.png"
+if LOGO.exists():
+    st.logo(str(LOGO), size="large")
 
 # ---------------- 사이드바 ----------------
 with st.sidebar:
